@@ -1,0 +1,21 @@
+data:
+  train_path: "data/train"
+  test_path: "data/test"
+
+model:
+  model_path: "model/meds_classifier.pt"
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  model_name: "efficientnet_b3"
+  input_size: 300
+  fc_hidden_dim: 512
+
+training:
+  random_state: 42
+  epochs: 20
+  batch_size: 16
+  patience: 5
+  min_delta_sign: 3
+  dropout_p: 0.2
+  learning_rate: 0.0001
+  weight_decay: 0.0001
